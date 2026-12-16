@@ -326,3 +326,145 @@ export const projectsData: ProjectData[] = [
     ]
   }
 ];
+
+
+
+export const projects = [
+  {
+    id: "coletor-requisitos",
+    number: "01",
+    title: "COLETOR DE REQUISITOS",
+    category: "REACT / TYPESCRIPT / VITE",
+    description: "Aplicação para registrar e organizar requisitos de software em estrutura hierárquica Cliente → Aplicação → Funcionalidade. Exporta JSON/PDF, breadcrumbs, tutoriais, persistência local. Projeto ADA UTFPR.",
+    image: "https://picsum.photos/seed/coletor-requisitos/600/400",
+    highlight: true,
+    link: "https://github.com/adaejbr/coletor-requisitos-software",
+  },
+  {
+    id: "caca-tesouro",
+    number: "02",
+    title: "CAÇA AO TESOURO DASHBOARD",
+    category: "REACT 19 / TYPESCRIPT / FIREBASE / TAILWIND v4",
+    description: "Dashboard admin + página pública QR para caça ao tesouro real no campus universitário. Três EJs, tempo real via Firestore, QR codes SVG, ranking equipes, memes com áudio, tema visual 'Mar & Pergaminho'.",
+    image: "https://picsum.photos/seed/caca-tesouro/600/400",
+    highlight: true,
+    link: "https://github.com/habner-gabryel/caca-ao-tesouro-dashboard",
+  },
+  {
+    id: "mapa-disponibilidade",
+    number: "03",
+    title: "MAPA DISPONIBILIDADE SEMANAL",
+    category: "REACT / TYPESCRIPT / FIREBASE / VITE",
+    description: "Ferramenta para coordenação de agendas da equipe ADA. Registro de disponibilidade, cálculo automático de melhores slots, sincronização tempo real via Firestore, deploy GitHub Pages.",
+    image: "https://picsum.photos/seed/mapa-disponibilidade/600/400",
+    link: "https://github.com/adaejbr/mapa-disponibilidade-semanal-ada",
+  },
+  {
+    id: "sistema-gestao-legado",
+    number: "04",
+    title: "SISTEMA DE GESTÃO LEGADO",
+    category: "JAVA / SPRING BOOT / MYSQL",
+    description: "Migração de sistema web legado para arquitetura moderna com Java 8, Spring Boot e MySQL. Ganhos expressivos de performance e responsividade mobile.",
+    image: "https://picsum.photos/seed/project1/600/400",
+  },
+  {
+    id: "sistema-rastreabilidade",
+    number: "05",
+    title: "SISTEMA DE RASTREABILIDADE",
+    category: "PHP / LARAVEL / MYSQL",
+    description: "Sistema de rastreamento de doenças para indústria frigorífica, construído do zero. Reduziu perdas operacionais e eliminou conflitos de reserva.",
+    image: "https://picsum.photos/seed/project2/600/400",
+  },
+  {
+    id: "controle-frota",
+    number: "06",
+    title: "CONTROLE DE FROTA",
+    category: "PHP / LARAVEL / JAVASCRIPT",
+    description: "Sistema de controle de veículos e reservas de frota. Gerencia quilometragem, reservas e manutenção da frota corporativa.",
+    image: "https://picsum.photos/seed/project3/600/400",
+  },
+  {
+    id: "ferramenta-llm-migracao",
+    number: "07",
+    title: "FERRAMENTA LLM PARA MIGRAÇÃO",
+    category: "JAVA / ANGULAR / LLM APIs",
+    description: "Ferramenta baseada em LLMs que traduz código legado, aplicando LLM APIs para apoiar a modernização de sistemas. Java 21, Angular 17.",
+    image: "https://picsum.photos/seed/project4/600/400",
+  },
+  {
+    id: "jogos-2d-plataforma",
+    number: "08",
+    title: "JOGOS 2D PLATAFORMA",
+    category: "GODOT / GDSCRIPT",
+    description: "Desenvolvimento de jogo 2D de plataforma na engine Godot. Implementação de lógica de gameplay, mecânicas e experiência do jogador.",
+    image: "https://picsum.photos/seed/project5/600/400",
+  },
+  {
+    id: "projetos-utfpr-ada",
+    number: "09",
+    title: "PROJETOS UTFPR - EJ ADA",
+    category: "JAVA 25 / ANGULAR / MYSQL",
+    description: "Liderança técnica de projetos full stack para comunidade acadêmica UTFPR. Padronização de repositórios GitHub, processos e qualidade de código.",
+    image: "https://picsum.photos/seed/project6/600/400",
+  },
+];
+
+export const experience = [
+  {
+    period: "NOV 2025 - ATUAL",
+    title: "TECH LEAD / DIRETOR DE PROJETOS",
+    subtitle: "ADA - Empresa Júnior UTFPR — Liderança técnica full stack, Java 25, Angular, MySQL. Padronização GitHub, engenharia de requisitos, gestão de equipe."
+  },
+  {
+    period: "MAI 2025 - JUL 2026",
+    title: "DESENVOLVEDOR FULL-STACK",
+    subtitle: "CI&T — Java 21/25, Spring Boot, Angular 17, React 19, Deno, Jest, Vitest, JUnit. Microsserviços, LLM APIs para migração legada, Scrum/Kanban."
+  },
+  {
+    period: "NOV 2024 - ABR 2025",
+    title: "DESENVOLVEDOR DE JOGOS",
+    subtitle: "AstralNix Game Studio — Godot, GDScript. Jogo 2D plataforma, gameplay mechanics, Kanban remoto."
+  },
+  {
+    period: "OUT 2021 - FEV 2025",
+    title: "DESENVOLVEDOR FULL-STACK",
+    subtitle: "SWA Sistemas — Java 8, Spring Boot, MySQL, HTML/CSS/JS. Migração legado para arquitetura moderna, performance, responsividade mobile, mentoria."
+  },
+  {
+    period: "MAR 2020 - SET 2021",
+    title: "DESENVOLVEDOR FULL-STACK",
+    subtitle: "Friella Alimentos — PHP (Laravel), MySQL, HTML, CSS, JS, jQuery. Dois sistemas do zero: rastreamento doenças e controle frota. Redução perdas."
+  },
+  {
+    period: "JUN 2018 - JUN 2019",
+    title: "ASSISTENTE DE TI",
+    subtitle: "Unit Computadores — Suporte usuário, manutenção hardware, redes, backup/recuperação dados, atendimento, vendas."
+  },
+];
+
+export const education = [
+  { period: "2022 - 2027", title: "BACHARELADO EM CIÊNCIA DA COMPUTAÇÃO", subtitle: "Universidade Tecnológica Federal do Paraná (UTFPR) — Previsão dez/2027" },
+  { period: "2018 - 2021", title: "TÉCNICO EM INFORMÁTICA", subtitle: "Colégio Estadual João Manoel Mondrone — Ensino médio técnico" },
+];
+
+export const certifications = [
+  "Desenvolvimento Seguro - Attack Techniques",
+  "FLOW User Junior Programmer",
+  "Desenvolvimento Seguro - Foundations",
+  "Certificate of completion: Claude 101",
+];
+
+export const techSkills = [
+  { category: "BACKEND", skills: ["Java 8-25", "Spring Boot", ".NET", "C#", "TypeScript", "PHP", "Laravel", "Deno", "Node.js"] },
+  { category: "FRONTEND", skills: ["React 19", "Angular 17", "TypeScript", "JavaScript", "HTML5", "CSS3", "jQuery", "GDScript"] },
+  { category: "DATABASES", skills: ["MySQL", "PostgreSQL", "SQL", "NoSQL"] },
+  { category: "CLOUD & DEVOPS", skills: ["Docker", "Git", "GitHub", "GitLab", "Bitbucket", "Jira", "CI/CD"] },
+  { category: "TESTING", skills: ["JUnit", "Jest", "Vitest"] },
+  { category: "METODOLOGIAS", skills: ["Scrum", "Kanban", "Scrumban", "Engenharia de Requisitos"] },
+];
+
+export const softSkills = [
+  "Liderança Técnica", "Gestão de Equipes", "Engenharia de Requisitos",
+  "Mentoria", "Comunicação", "Resolução de Problemas",
+  "Trabalho em Equipe", "Metodologias Ágeis", "Arquitetura de Software",
+];
