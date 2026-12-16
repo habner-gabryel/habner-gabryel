@@ -2,7 +2,7 @@ import { useParams, Link } from 'react-router-dom';
 import { projectsData } from '../data/projects';
 import { FloatingPill } from '../components/FloatingPill';
 import DemoIcon from '../components/icons/Demo';
-import GitHubIcon from '../components/icons/github';
+import GitHubIcon from '../components/icons/Github';
 
 export function ProjectDetail() {
   const { id } = useParams<{ id: string }>();
