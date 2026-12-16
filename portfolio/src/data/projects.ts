@@ -23,9 +23,9 @@ export const projectsData: ProjectData[] = [
     id: "coletor-requisitos",
     number: "01",
     title: "COLETOR DE REQUISITOS DE SOFTWARE",
-    category: "REACT / TYPESCRIPT / VITE",
-    shortDescription: "Aplicação para registrar e organizar requisitos de software em estrutura hierárquica Cliente → Aplicação → Funcionalidade. Exporta JSON/PDF, breadcrumbs, tutoriais, persistência local. Projeto ADA UTFPR.",
-    fullDescription: "O Coletor de Requisitos de Software é uma ferramenta web interativa construída para a comunidade e projetos da Empresa Júnior ADA (UTFPR). A aplicação simplifica o processo de levantamento e documentação de requisitos, permitindo aos desenvolvedores e analistas cadastrar clientes, aplicações e funcionalidades completas em uma hierarquia organizada, mantendo contexto técnico e comercial em um único fluxo unificado.",
+    category: "REACT / TYPESCRIPT / FIREBASE",
+    shortDescription: "Plataforma de requisitos com autenticação, dados compartilhados no Firestore, formulários configuráveis, exportação PDF/JSON e calculadora de custos com cotação PTAX. Projeto ADA UTFPR.",
+    fullDescription: "O Coletor de Requisitos de Software é uma aplicação web da Empresa Júnior ADA (UTFPR) para organizar o levantamento de requisitos por cliente, aplicação e funcionalidade. A evolução recente substituiu o armazenamento local por Firebase Authentication e Cloud Firestore, habilitando contas e compartilhamento de dados. A plataforma também reúne formulários e templates, tutoriais públicos e uma calculadora de custos integrada à documentação exportada.",
     image: "https://picsum.photos/seed/coletor-requisitos/800/500",
     screenshots: [
       {
@@ -46,23 +46,25 @@ export const projectsData: ProjectData[] = [
     ],
     highlight: true,
     githubUrl: "https://github.com/adaejbr/coletor-requisitos-software",
-    stacks: ["React 19", "TypeScript", "Vite", "Tailwind CSS", "LocalStorage API", "jspdf / html2pdf"],
+    demoUrl: "https://adaejbr.github.io/coletor-requisitos-software/",
+    stacks: ["React 19", "TypeScript", "Vite 8", "Firebase Auth", "Cloud Firestore", "Tailwind CSS 4", "React Hook Form", "Zod", "@react-pdf/renderer"],
     architectureAndDesign: [
       {
-        title: "Arquitetura Componentizada & Persistência Local",
-        description: "Estruturada em React funcional com TypeScript estrito. Os dados são mantidos com persistência reativa no LocalStorage do navegador para garantia de velocidade e uso offline sem necessidade de infraestrutura pesada."
+        title: "Autenticação & Persistência em Nuvem",
+        description: "Firebase Authentication gerencia o acesso e Cloud Firestore armazena clientes, aplicações, formulários, respostas e cálculos. Regras de acesso permitem compartilhar dados entre usuários autorizados."
       },
       {
-        title: "Design Brutalista & Alta Usabilidade",
-        description: "Adota uma linguagem visual marcante em alto contraste com bordas bem definidas e tipografia técnica, priorizando legibilidade para reuniões com clientes e fácil exportação."
+        title: "Formulários & Estimativas Integradas",
+        description: "A organização por hooks e serviços conecta formulários validados com React Hook Form e Zod à calculadora de esforço, hospedagem e manutenção. Resultados podem ser selecionados para inclusão no PDF de entrega."
       }
     ],
     keyFeatures: [
       "Cadastro e gerenciamento de Clientes, Aplicações e Funcionalidades",
       "Mapeamento completo de Entidades, Campos, Usuários, Ações e Relacionamentos",
-      "Exportação nativa da documentação em JSON e PDF",
-      "Persistência automática local no navegador",
-      "Navegação intuitiva por Breadcrumbs e Central de Tutoriais"
+      "Autenticação, persistência no Firestore e compartilhamento de dados entre usuários",
+      "Formulários configuráveis, templates e tutoriais públicos",
+      "Calculadora de custos com estimativas de desenvolvimento, hospedagem e manutenção",
+      "Exportação em JSON e PDF, com seleção dos cálculos incluídos no documento"
     ]
   },
   {
@@ -334,8 +336,8 @@ export const projects = [
     id: "coletor-requisitos",
     number: "01",
     title: "COLETOR DE REQUISITOS",
-    category: "REACT / TYPESCRIPT / VITE",
-    description: "Aplicação para registrar e organizar requisitos de software em estrutura hierárquica Cliente → Aplicação → Funcionalidade. Exporta JSON/PDF, breadcrumbs, tutoriais, persistência local. Projeto ADA UTFPR.",
+    category: "REACT / TYPESCRIPT / FIREBASE",
+    description: "Gestão de requisitos com autenticação e dados no Firestore, formulários configuráveis, exportação PDF/JSON e calculadora integrada de custos com cotação PTAX. Projeto ADA UTFPR.",
     image: "https://picsum.photos/seed/coletor-requisitos/600/400",
     highlight: true,
     link: "https://github.com/adaejbr/coletor-requisitos-software",
@@ -344,7 +346,7 @@ export const projects = [
     id: "caca-tesouro",
     number: "02",
     title: "CAÇA AO TESOURO DASHBOARD",
-    category: "REACT 19 / TYPESCRIPT / FIREBASE / TAILWIND v4",
+    category: "REACT / TYPESCRIPT / FIREBASE",
     description: "Dashboard admin + página pública QR para caça ao tesouro real no campus universitário. Três EJs, tempo real via Firestore, QR codes SVG, ranking equipes, memes com áudio, tema visual 'Mar & Pergaminho'.",
     image: "https://picsum.photos/seed/caca-tesouro/600/400",
     highlight: true,
