@@ -1,0 +1,328 @@
+export interface ProjectData {
+  id: string;
+  number: string;
+  title: string;
+  category: string;
+  shortDescription: string;
+  fullDescription: string;
+  image: string;
+  screenshots: { title: string; caption: string; url: string }[];
+  highlight?: boolean;
+  githubUrl?: string;
+  demoUrl?: string;
+  stacks: string[];
+  architectureAndDesign: {
+    title: string;
+    description: string;
+  }[];
+  keyFeatures: string[];
+}
+
+export const projectsData: ProjectData[] = [
+  {
+    id: "coletor-requisitos",
+    number: "01",
+    title: "COLETOR DE REQUISITOS DE SOFTWARE",
+    category: "REACT / TYPESCRIPT / VITE",
+    shortDescription: "Aplicação para registrar e organizar requisitos de software em estrutura hierárquica Cliente → Aplicação → Funcionalidade. Exporta JSON/PDF, breadcrumbs, tutoriais, persistência local. Projeto ADA UTFPR.",
+    fullDescription: "O Coletor de Requisitos de Software é uma ferramenta web interativa construída para a comunidade e projetos da Empresa Júnior ADA (UTFPR). A aplicação simplifica o processo de levantamento e documentação de requisitos, permitindo aos desenvolvedores e analistas cadastrar clientes, aplicações e funcionalidades completas em uma hierarquia organizada, mantendo contexto técnico e comercial em um único fluxo unificado.",
+    image: "https://picsum.photos/seed/coletor-requisitos/800/500",
+    screenshots: [
+      {
+        title: "Estrutura Hierárquica & Hub",
+        caption: "Navegação por breadcrumbs para gerenciamento de Clientes, Aplicações e Funcionalidades.",
+        url: "https://picsum.photos/seed/coletor-screen1/800/500"
+      },
+      {
+        title: "Mapeamento de Entidades & Relacionamentos",
+        caption: "Formulários detalhados para entrada de campos, usuários, ações e regras de negócio.",
+        url: "https://picsum.photos/seed/coletor-screen2/800/500"
+      },
+      {
+        title: "Exportação Multiformato (PDF/JSON)",
+        caption: "Geração instantânea de relatórios legíveis em PDF ou backups estruturados em JSON.",
+        url: "https://picsum.photos/seed/coletor-screen3/800/500"
+      }
+    ],
+    highlight: true,
+    githubUrl: "https://github.com/adaejbr/coletor-requisitos-software",
+    stacks: ["React 19", "TypeScript", "Vite", "Tailwind CSS", "LocalStorage API", "jspdf / html2pdf"],
+    architectureAndDesign: [
+      {
+        title: "Arquitetura Componentizada & Persistência Local",
+        description: "Estruturada em React funcional com TypeScript estrito. Os dados são mantidos com persistência reativa no LocalStorage do navegador para garantia de velocidade e uso offline sem necessidade de infraestrutura pesada."
+      },
+      {
+        title: "Design Brutalista & Alta Usabilidade",
+        description: "Adota uma linguagem visual marcante em alto contraste com bordas bem definidas e tipografia técnica, priorizando legibilidade para reuniões com clientes e fácil exportação."
+      }
+    ],
+    keyFeatures: [
+      "Cadastro e gerenciamento de Clientes, Aplicações e Funcionalidades",
+      "Mapeamento completo de Entidades, Campos, Usuários, Ações e Relacionamentos",
+      "Exportação nativa da documentação em JSON e PDF",
+      "Persistência automática local no navegador",
+      "Navegação intuitiva por Breadcrumbs e Central de Tutoriais"
+    ]
+  },
+  {
+    id: "caca-tesouro-dashboard",
+    number: "02",
+    title: "CAÇA AO TESOURO — DASHBOARD & QR PÚBLICO",
+    category: "REACT 19 / TYPESCRIPT / FIREBASE / TAILWIND v4",
+    shortDescription: "Dashboard admin + página pública QR para caça ao tesouro real no campus universitário. Três EJs, tempo real via Firestore, QR codes SVG, ranking equipes, memes com áudio, tema visual 'Mar & Pergaminho'.",
+    fullDescription: "Sistema completo desenvolvido para gerenciar uma caça ao tesouro presencial realizada no campus da UTFPR, envolvendo membros de três Empresas Juniores. Combina uma experiência pública interativa onde participantes escaneiam QR codes espalhados pelo campus para obter pistas e memes com áudio, e um Painel de Controle Administrativo em tempo real para monitoramento, criação de QR codes e acompanhamento do ranking por equipe.",
+    image: "https://picsum.photos/seed/caca-tesouro/800/500",
+    screenshots: [
+      {
+        title: "Painel Administrativo & Monitoramento",
+        caption: "Acompanhamento em tempo real de acessos, estatísticas e gerenciamento das equipes.",
+        url: "https://picsum.photos/seed/caca-screen1/800/500"
+      },
+      {
+        title: "Interface Pública QR & Recompensas",
+        caption: "Experiência mobile com temática pirata, revelando pistas ou memes interativos com áudio.",
+        url: "https://picsum.photos/seed/caca-screen2/800/500"
+      },
+      {
+        title: "Gerador e Impressão de QR Codes SVG",
+        caption: "Ferramenta integrada para renderizar e imprimir códigos QR vetoriais para fixação no campus.",
+        url: "https://picsum.photos/seed/caca-screen3/800/500"
+      }
+    ],
+    highlight: true,
+    githubUrl: "https://github.com/habner-gabryel/caca-ao-tesouro-dashboard",
+    stacks: ["React 19", "TypeScript", "Firebase Auth", "Firestore", "Tailwind CSS v4", "qrcode.react", "Vite 8", "oxlint"],
+    architectureAndDesign: [
+      {
+        title: "Backend-as-a-Service (BaaS) com Firebase & Realtime",
+        description: "Utiliza Firestore Listeners para propagação instantânea de eventos sem necessidade de refresh manual. Regras de segurança rigorosas no servidor (Firestore Security Rules) garantem que a criação de registros de acesso só ocorra via validação de payload ativo."
+      },
+      {
+        title: "Tema Visual 'Mar & Pergaminho'",
+        description: "Design brutalista e imersivo inspirado em navegação náutica com tons de mar profundo, dourado latão e fundo textura pergaminho. Elementos animados como rosa dos ventos e garrafas SVG enriquecem a experiência dos participantes."
+      }
+    ],
+    keyFeatures: [
+      "Rotas públicas para escaneamento de QR Code com identificação de equipe",
+      "Painel administrativo protegido com Firebase Auth",
+      "Atualização em tempo real de ranking e acessos via Firestore Stream",
+      "Geração client-side e impressão de QR Codes vetoriais (SVG)",
+      "Animações personalizadas e integração de áudio para interação"
+    ]
+  },
+  {
+    id: "mapa-disponibilidade",
+    number: "03",
+    title: "MAPA DE DISPONIBILIDADE SEMANAL — ADA",
+    category: "REACT / TYPESCRIPT / FIREBASE / VITE",
+    shortDescription: "Ferramenta para coordenação de agendas da equipe ADA. Registro de disponibilidade, cálculo automático de melhores slots, sincronização tempo real via Firestore, deploy GitHub Pages.",
+    fullDescription: "O Mapa de Disponibilidade Semanal é uma solução criada para eliminar trocas excessivas de mensagens na coordenação de reuniões da Empresa Júnior ADA. A aplicação permite que os assessores de múltiplos diretórios e projetos brinquem com uma grade de horários intuitiva, cruzando disponibilidades para identificar instantaneamente os melhores 'slots' de reunião da equipe.",
+    image: "https://picsum.photos/seed/mapa-disponibilidade/800/500",
+    screenshots: [
+      {
+        title: "Grid Interativo de Horários",
+        caption: "Marcação simples de disponibilidades dividida por dias da semana e intervalos de horas.",
+        url: "https://picsum.photos/seed/mapa-screen1/800/500"
+      },
+      {
+        title: "Cálculo e Heatmap de Slots Comuns",
+        caption: "Visualização consolidada destacando os horários com maior interseção entre membros.",
+        url: "https://picsum.photos/seed/mapa-screen2/800/500"
+      }
+    ],
+    githubUrl: "https://github.com/adaejbr/mapa-disponibilidade-semanal-ada",
+    demoUrl: "https://adaejbr.github.io/mapa-disponibilidade-semanal-ada/",
+    stacks: ["React", "TypeScript", "Firebase Firestore", "Vite", "CSS Modules"],
+    architectureAndDesign: [
+      {
+        title: "Estrutura de Dados Compacta no Firestore",
+        description: "Utiliza uma estrutura de chave-valor otimizada onde as disponibilidades são consolidadas em arrays no formato 'dayIndex-hour' para leituras e atualizações ultra-rápidas."
+      },
+      {
+        title: "Foco em Usabilidade e Mobilidade",
+        description: "Layout limpo focado na facilidade de toque para celulares e computadores, com mapas de calor sutis para tomada de decisão rápida pelos gestores."
+      }
+    ],
+    keyFeatures: [
+      "Seleção interativa de horários livres por dia da semana",
+      "Agrupamento de membros por diretoria/setor",
+      "Sincronização em tempo real via Firestore",
+      "Heatmap dos melhores horários para reuniões de grupo"
+    ]
+  },
+  {
+    id: "sistema-gestao-legado",
+    number: "04",
+    title: "SISTEMA DE GESTÃO WEB & MIGRAÇÃO LEGADA",
+    category: "JAVA / SPRING BOOT / MYSQL",
+    shortDescription: "Migração de sistema web legado para arquitetura moderna com Java 8, Spring Boot e MySQL. Ganhos expressivos de performance e responsividade mobile.",
+    fullDescription: "Projeto de modernização arquitetural e refatoração de um sistema corporativo web legado na SWA Sistemas. A iniciativa envolveu a conversão de estruturas antigas e monolíticas para APIs REST escaláveis com Java e Spring Boot, além do redesenho completo de telas para garantirem total responsividade mobile e alta performance de carregamento.",
+    image: "https://picsum.photos/seed/project1/800/500",
+    screenshots: [
+      {
+        title: "Dashboard de Gestão Renovado",
+        caption: "Nova interface moderna e otimizada para navegação em dispositivos móveis e desktop.",
+        url: "https://picsum.photos/seed/gestao-screen1/800/500"
+      }
+    ],
+    stacks: ["Java 8", "Spring Boot", "MySQL", "HTML5", "CSS3", "JavaScript"],
+    architectureAndDesign: [
+      {
+        title: "Arquitetura RESTful & Separação de Camadas",
+        description: "Refatoração do código antigo acoplado em uma arquitetura limpa em camadas (Controller, Service, Repository), isolando a lógica de negócios e expondo endpoints seguros em REST."
+      }
+    ],
+    keyFeatures: [
+      "Migração de código antigo para arquitetura Java Spring moderna",
+      "Melhoria significativa de tempo de resposta em requisições de banco",
+      "Interface responsiva adaptada para uso corporativo móvel",
+      "Documentação e facilitação para manutenção por novos desenvolvedores"
+    ]
+  },
+  {
+    id: "sistema-rastreabilidade",
+    number: "05",
+    title: "SISTEMA DE RASTREABILIDADE DE DOENÇAS",
+    category: "PHP / LARAVEL / MYSQL",
+    shortDescription: "Sistema de rastreamento de doenças para indústria frigorífica, construído do zero. Reduziu perdas operacionais e eliminou conflitos de reserva.",
+    fullDescription: "Desenvolvido do zero para a Friella Alimentos, este sistema garante o rastreamento sanitário e de saúde no processamento industrial frigorífico. O software acompanha lotes e históricos clínicos, reduzindo drasticamente perdas operacionais e assegurando conformidade com normas sanitárias rígidas.",
+    image: "https://picsum.photos/seed/project2/800/500",
+    screenshots: [
+      {
+        title: "Módulo de Controle e Histórico Sanitário",
+        caption: "Visualização e registro de dados de amostragem por lote sanitário.",
+        url: "https://picsum.photos/seed/rastreio-screen1/800/500"
+      }
+    ],
+    stacks: ["PHP 7", "Laravel", "MySQL", "JavaScript", "jQuery", "Bootstrap"],
+    architectureAndDesign: [
+      {
+        title: "Modelo MVC com Laravel Framework",
+        description: "Construção sob padrão MVC garantindo validações rigorosas de dados na camada de modelo e facilidade no rastreamento de auditorias industriais."
+      }
+    ],
+    keyFeatures: [
+      "Registro e rastreamento de ocorrências sanitárias por lote",
+      "Geração de relatórios gerenciais para inspeção",
+      "Controle de acesso por níveis de usuário industrial",
+      "Histórico completo de auditorias"
+    ]
+  },
+  {
+    id: "controle-frota",
+    number: "06",
+    title: "SISTEMA DE CONTROLE DE FROTA CORPORATIVA",
+    category: "PHP / LARAVEL / JAVASCRIPT",
+    shortDescription: "Sistema de controle de veículos e reservas de frota. Gerencia quilometragem, reservas e manutenção da frota corporativa.",
+    fullDescription: "Aplicação full stack concebida para gerenciar integralmente os veículos da frota corporativa da Friella Alimentos. O sistema gerencia agendamentos, saídas, devoluções, controle de quilometragem e alertas de manutenção preventiva, eliminando totalmente sobreposições e conflitos de reserva.",
+    image: "https://picsum.photos/seed/project3/800/500",
+    screenshots: [
+      {
+        title: "Calendário e Agenda de Reservas",
+        caption: "Visão intuitiva das saídas agendadas e disponibilidade dos veículos.",
+        url: "https://picsum.photos/seed/frota-screen1/800/500"
+      }
+    ],
+    stacks: ["PHP", "Laravel", "MySQL", "JavaScript", "jQuery", "CSS3"],
+    architectureAndDesign: [
+      {
+        title: "Gerenciamento de Regras de Concorrência",
+        description: "Algoritmos no servidor para validação de conflito de horários de saída de veículos e acompanhamento contínuo de odômetros."
+      }
+    ],
+    keyFeatures: [
+      "Agendamento e reserva de veículos em tempo real",
+      "Registro de quilometragem inicial e final por viagem",
+      "Módulo de alertas de manutenção periódica",
+      "Histórico completo de utilização por condutor"
+    ]
+  },
+  {
+    id: "ferramenta-llm-migracao",
+    number: "07",
+    title: "FERRAMENTA LLM PARA TRADUÇÃO DE CÓDIGO LEGADO",
+    category: "JAVA / ANGULAR / LLM APIs",
+    shortDescription: "Ferramenta baseada em LLMs que traduz código legado, aplicando LLM APIs para apoiar a modernização de sistemas. Java 21, Angular 17.",
+    fullDescription: "Iniciativa desenvolvida na CI&T com foco na modernização acelerada de ecossistemas corporativos. O projeto aplica APIs de Modelos de Linguagem (LLMs) para analisar, sintetizar e traduzir trechos de código em linguagens legadas para frameworks modernos como Java 21 com Spring Boot e Angular 17.",
+    image: "https://picsum.photos/seed/project4/800/500",
+    screenshots: [
+      {
+        title: "Interface de Análise e Refatoração Assistida por IA",
+        caption: "Comparação lado a lado entre código legado e sugestões traduzidas por LLMs.",
+        url: "https://picsum.photos/seed/llm-screen1/800/500"
+      }
+    ],
+    stacks: ["Java 21", "Spring Boot", "Angular 17", "LLM APIs (OpenAI/Anthropic)", "Feign Client", "JUnit", "Vitest"],
+    architectureAndDesign: [
+      {
+        title: "Integração Resiliente de APIs LLM via Feign",
+        description: "Arquitetura desacoplada na qual o backend em Java 21 orquestra chamadas resilientes a modelos de IA com fallbacks e validações de sintaxe antes de retornar o código ao front-end."
+      }
+    ],
+    keyFeatures: [
+      "Análise de padrões de código antigo e geração de equivalentes modernos",
+      "Interface rica em Angular 17 com suporte a diff visual de código",
+      "Aceleração comprovada no ciclo de refatoração de sistemas legados",
+      "Testes automatizados cobrindo fluxos de integração com IA"
+    ]
+  },
+  {
+    id: "jogos-2d-plataforma",
+    number: "08",
+    title: "JOGO 2D DE PLATAFORMA — ASTRALNIX",
+    category: "GODOT / GDSCRIPT",
+    shortDescription: "Desenvolvimento de jogo 2D de plataforma na engine Godot. Implementação de lógica de gameplay, mecânicas e experiência do jogador.",
+    fullDescription: "Desenvolvimento técnico de um jogo de plataforma 2D em colaboração com a equipe do estúdio AstralNix Games. Projeto focado na implementação de físicas customizadas, movimentação fluida do personagem, gerenciamento de estados, mecânicas de combate e fases interativas.",
+    image: "https://picsum.photos/seed/project5/800/500",
+    screenshots: [
+      {
+        title: "Cena de Gameplay e Física de Plataforma",
+        caption: "Fases com mecânicas de pulo, movimentação fluida e interação com cenários.",
+        url: "https://picsum.photos/seed/game-screen1/800/500"
+      }
+    ],
+    stacks: ["Godot Engine", "GDScript", "Kanban / Git"],
+    architectureAndDesign: [
+      {
+        title: "Arquitetura baseada em Nós e Máquina de Estados (FSM)",
+        description: "Uso da estrutura hierárquica do Godot somada a máquinas de estado finito para gerenciar as animações, colisões e ações do jogador sem acoplamento."
+      }
+    ],
+    keyFeatures: [
+      "Máquina de estados finitos para física do jogador",
+      "Design de mecânicas de plataforma e obstáculos",
+      "Otimização de rotinas de colisão e performance 2D",
+      "Trabalho em equipe técnica remota organizado via Kanban"
+    ]
+  },
+  {
+    id: "projetos-utfpr-ada",
+    number: "09",
+    title: "LIDERANÇA TÉCNICA E PROJETOS UTFPR — ADA",
+    category: "JAVA 25 / ANGULAR / MYSQL",
+    shortDescription: "Liderança técnica de projetos full stack para comunidade acadêmica UTFPR. Padronização de repositórios GitHub, processos e qualidade de código.",
+    fullDescription: "Atuação como Tech Lead e Diretor de Projetos da Empresa Júnior ADA (UTFPR Campus Medianeira). Liderança no desenvolvimento de aplicações full stack com Java 25, Angular e MySQL, refinamento de requisitos comerciais, arquitetura de software e mentoria contínua para membros do time.",
+    image: "https://picsum.photos/seed/project6/800/500",
+    screenshots: [
+      {
+        title: "Padronização e Arquitetura do Repositório",
+        caption: "Estruturação de boas práticas de commits, reviews de código e CI/CD.",
+        url: "https://picsum.photos/seed/ada-screen1/800/500"
+      }
+    ],
+    stacks: ["Java 25", "Spring Boot", "Angular", "MySQL", "Git / GitHub Actions", "Scrum / Kanban"],
+    architectureAndDesign: [
+      {
+        title: "Padronização de Repositórios & Boas Práticas",
+        description: "Criação de templates de projetos, convenções de código rigorosas e fluxos de Pull Request automatizados para garantir alta qualidade das entregas do time acadêmico."
+      }
+    ],
+    keyFeatures: [
+      "Definição da stack tecnológica e arquitetura dos projetos",
+      "Condução de refinamentos técnicos e engenharia de requisitos",
+      "Capacitação técnica de membros e suporte em Java/Angular",
+      "Gestão ágil de times de desenvolvimento"
+    ]
+  }
+];
