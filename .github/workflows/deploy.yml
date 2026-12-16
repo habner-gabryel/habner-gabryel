@@ -15,6 +15,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      VITE_BASE_URL: /habner-gabryel/
     steps:
       - name: Checkout
         uses: actions/checkout@v4
